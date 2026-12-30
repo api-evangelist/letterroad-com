@@ -64,5 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Letter Road Agent Inbox is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://letterroad.com/
+Letter Road provides an AI‑agent inbox service that lets teams give their artificial intelligence agents a dedicated email address. Users can sign up for a free trial, view pricing, and manage their inbox through a web interface. The platform emphasizes privacy, security, and easy integration for AI‑driven workflows, positioning itself as a SaaS solution for automated email handling.
+
+**Areas:** Company · Mail · Inbox · API · Automation
+
+## Letter Road Agent Inbox on APIs.io
+
+Everything profiled for Letter Road Agent Inbox is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/letterroad-com/](https://apis.io/providers/letterroad-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Letter Road API](https://apis.io/apis/letterroad-com/letter-road-api/) — Public REST API for agentic mailbox access.
+- [Letter Road API V1 API](https://apis.io/apis/letterroad-com/letter-road-api-v1-api/) — Public REST API for agentic mailbox access. Authenticate with a Personal Access Token (PAT) issued via Settings > Agent Tokens, or with an OAuth 2.1 access…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Letterroad Com Webhooks](https://apis.io/asyncapis/letterroad-com/letterroad-com-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AgentSetupPreflight](https://apis.io/schemas/letterroad-com/letterroad-com-agent-setup-preflight/)
+- [AgentToken](https://apis.io/schemas/letterroad-com/letterroad-com-agent-token/)
+- [Email](https://apis.io/schemas/letterroad-com/letterroad-com-email/)
+- [OneShotSetupInput](https://apis.io/schemas/letterroad-com/letterroad-com-one-shot-setup-input/)
+- [ReplyContentResponse](https://apis.io/schemas/letterroad-com/letterroad-com-reply-content-response/)
+- [SendMessageRequest](https://apis.io/schemas/letterroad-com/letterroad-com-send-message-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Letterroad Com Context](https://apis.io/jsonld/letterroad-com/letterroad-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Letter Road Agent Inbox API Rules](https://apis.io/rules/letterroad-com/letterroad-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Letter Road Agent Inbox Authentication](https://apis.io/security/letterroad-com/letterroad-com-authentication/)
+- [Letter Road Agent Inbox Domain Security](https://apis.io/security/letterroad-com/letterroad-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Letter Road Agent Inbox Plans Pricing](https://apis.io/plans/letterroad-com/letterroad-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://letterroad.com/)
+- [Getting started](https://letterroad.com/mcp/company)
+- [API reference](https://letterroad.com/llms.txt)
+- [Pricing](https://letterroad.com/pricing)
+- [Sign up](https://letterroad.com/sign-up?redirect_url=%2Fonboarding%3Fsetup%3Dcompany)
+- [Support](https://letterroad.com/support)
+- [Changelog](https://letterroad.com/releases)
+- [Terms of service](https://letterroad.com/terms)
+- [Privacy policy](https://letterroad.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.0** — strong · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 64.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 44.2 |
+| Access clarity | 59.1 |
+
+**Agent readiness 42.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 18.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/letterroad-com/](https://apis.io/providers/letterroad-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Letter Road Agent Inbox: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/letterroad-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
